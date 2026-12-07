@@ -1,0 +1,6 @@
+{
+  "name": "Anish Study",
+  "description": "Class 9 to UPSC | ITI All Trades learning portal with structured courses, bilingual notes, interactive quizzes, student dashboard, and secure admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
